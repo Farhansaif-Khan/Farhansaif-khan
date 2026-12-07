@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" alt="Farhan Khan. Builds small things people use. Explains every line." width="100%" />
+<img src="assets/hero.svg" alt="Farhansaif Khan. Builds small things people use. Explains every line." width="100%" />
 
-**IT undergrad, class of 2028, Aurangabad (India).** I build small, backend-leaning software in TypeScript, SQL and Python.
+**Farhansaif Khan**, IT engineering student at MGM University, Aurangabad, India (class of 2028). I build small, backend-leaning software in TypeScript, SQL and Python.
 
 | | |
 |---|---|
@@ -11,4 +11,4 @@
 
 Most of my work is private for now. That changes one repo at a time.
 
-[LinkedIn](https://www.linkedin.com/in/farhan-khan-441789327/)
+[Site](https://farhansaif-khan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/farhan-khan-441789327/) · [ORCID](https://orcid.org/0009-0001-4956-8954)
