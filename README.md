@@ -11,4 +11,4 @@
 
 Most of my work is private for now. That changes one repo at a time.
 
-[Site](https://farhansaif-khan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/farhan-khan-441789327/) · [ORCID](https://orcid.org/0009-0001-4956-8954)
+[Site](https://farhansaif-khan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/farhansaif-khan) · [ORCID](https://orcid.org/0009-0001-4956-8954)
