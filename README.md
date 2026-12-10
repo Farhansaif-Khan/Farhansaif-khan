@@ -6,20 +6,20 @@
 </p>
 
 <p align="center">
-  <a href="https://farhansaif-khan.vercel.app"><img src="https://img.shields.io/badge/site-farhansaif--khan.vercel.app-8fd3f0?style=flat-square&labelColor=0b1622" alt="Site" /></a>
-  <a href="https://www.linkedin.com/in/farhansaif-khan"><img src="https://img.shields.io/badge/LinkedIn-farhansaif--khan-8fd3f0?style=flat-square&labelColor=0b1622" alt="LinkedIn" /></a>
-  <a href="https://orcid.org/0009-0001-4956-8954"><img src="https://img.shields.io/badge/ORCID-0009--0001--4956--8954-8fd3f0?style=flat-square&labelColor=0b1622" alt="ORCID" /></a>
+  <a href="https://farhansaif-khan.vercel.app"><img src="https://img.shields.io/badge/site-farhansaif--khan.vercel.app-8fd3f0?style=flat-square&labelColor=24384c" alt="Site" /></a>
+  <a href="https://www.linkedin.com/in/farhansaif-khan"><img src="https://img.shields.io/badge/LinkedIn-farhansaif--khan-8fd3f0?style=flat-square&labelColor=24384c" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0001-4956-8954"><img src="https://img.shields.io/badge/ORCID-0009--0001--4956--8954-8fd3f0?style=flat-square&labelColor=24384c" alt="ORCID" /></a>
 </p>
 
 **Farhansaif Khan**, IT engineering student at MGM University, Aurangabad, India (class of 2028). I build small, backend-leaning software in TypeScript, SQL and Python.
 
-| | |
-|---|---|
-| **Stack** | TypeScript, Next.js, Tailwind, SQL, Python (Flask, PyTorch), C++ for DSA |
-| **Now** | Taking my own projects apart until I can explain every line |
-| **Rule** | If I can't explain the code, I don't get to keep it |
-| **Soon** | One public write-up per finished project, each with a real number in it |
-| **Also** | Social media co-head at IEEE IICT · guitar when the build fails |
+<table>
+  <tr><td><b>Stack</b></td><td>TypeScript, Next.js, Tailwind, SQL, Python (Flask, PyTorch), C++ for DSA</td></tr>
+  <tr><td><b>Now</b></td><td>Taking my own projects apart until I can explain every line</td></tr>
+  <tr><td><b>Rule</b></td><td>If I can't explain the code, I don't get to keep it</td></tr>
+  <tr><td><b>Soon</b></td><td>One public write-up per finished project, each with a real number in it</td></tr>
+  <tr><td><b>Also</b></td><td>Social media co-head at IEEE IICT · guitar when the build fails</td></tr>
+</table>
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-0b1622?style=flat-square&logo=typescript&logoColor=8fd3f0" alt="TypeScript" />
